@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Search for Title in Netflix App",
+    "description": "User is able to search for Bloons TD 6 in the Netflix app.",
+    "tags": [
+      "navigation",
+      "search"
+    ],
+    "agent_result": "Done: Found 'Bloons TD 6' in Netflix search results under Mobile Games, categorized as Strategy. Subtext indicates 'New Update'.",
+    "passed": true,
+    "elapsed_s": 131.625
+  },
+  {
+    "id": 2,
+    "name": "Game Details Page Loads Correctly",
+    "description": "Game details page loads properly and all key details (title, description, genre, Play/Install button) are visible.",
+    "tags": [
+      "navigation",
+      "ui"
+    ],
+    "agent_result": "Done: The 'Bloons TD 6' page was successfully verified showing the title 'Bloons TD 6', the game description ('Strategy'), and a visible 'Play Game' button.",
+    "passed": true,
+    "elapsed_s": 67.59299999999348
+  },
+  {
+    "id": 3,
+    "name": "Game Launches from Netflix App",
+    "description": "Verify the game launches from the Netflix app Play button.",
+    "tags": [
+      "launch",
+      "lifecycle"
+    ],
+    "agent_result": "Done: Game launched successfully",
+    "passed": true,
+    "elapsed_s": 85.25
+  },
+  {
+    "id": 4,
+    "name": "Game Launches from Application Shortcut",
+    "description": "Verify the game can launch directly from the Android home screen shortcut.",
+    "tags": [
+      "launch",
+      "lifecycle"
+    ],
+    "agent_result": "Failed: Bloons TD 6 shortcut is visible on the home screen, but the game does not launch successfully upon tapping the icon.",
+    "passed": false,
+    "elapsed_s": 88.93700000003446
+  },
+  {
+    "id": 5,
+    "name": "Game Data Loads After Profile Switch",
+    "description": "Verify game data loads correctly after switching Netflix profiles — each profile should have independent save state.",
+    "tags": [
+      "profile",
+      "data"
+    ],
+    "agent_result": "Done: Successfully switched to another profile and reloaded Bloons TD 6's main menu for the new profile.",
+    "passed": true,
+    "elapsed_s": 261.21899999998277
+  }
+]

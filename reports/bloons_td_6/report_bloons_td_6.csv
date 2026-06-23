@@ -1,0 +1,6 @@
+ID,Name,Description,Tags,Passed,Elapsed (s),Agent Result
+1,Search for Title in Netflix App,User is able to search for Bloons TD 6 in the Netflix app.,"navigation, search",PASS,131.62,"Done: Found 'Bloons TD 6' in Netflix search results under Mobile Games, categorized as Strategy. Subtext indicates 'New Update'."
+2,Game Details Page Loads Correctly,"Game details page loads properly and all key details (title, description, genre, Play/Install button) are visible.","navigation, ui",PASS,67.59,"Done: The 'Bloons TD 6' page was successfully verified showing the title 'Bloons TD 6', the game description ('Strategy'), and a visible 'Play Game' button."
+3,Game Launches from Netflix App,Verify the game launches from the Netflix app Play button.,"launch, lifecycle",PASS,85.25,Done: Game launched successfully
+4,Game Launches from Application Shortcut,Verify the game can launch directly from the Android home screen shortcut.,"launch, lifecycle",FAIL,88.94,"Failed: Bloons TD 6 shortcut is visible on the home screen, but the game does not launch successfully upon tapping the icon."
+5,Game Data Loads After Profile Switch,Verify game data loads correctly after switching Netflix profiles — each profile should have independent save state.,"profile, data",PASS,261.22,Done: Successfully switched to another profile and reloaded Bloons TD 6's main menu for the new profile.
